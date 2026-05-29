@@ -9,20 +9,18 @@ namespace Lumivate.DotJournal.Data
 		// TODO-dotjournal step 2: Add a DbSet for JournalEntry
 		//   public DbSet<JournalEntry> JournalEntries { get; set; }
 		//
-		// Then run the migration commands in the Package Manager Console
-		// (Tools > NuGet Package Manager > Package Manager Console):
+		// Then create a migration. From your IDE's terminal (View > Terminal
+		// in Visual Studio or VS Code), run:
+		//   dotnet ef migrations add AddJournalEntries
+		//   dotnet ef database update
 		//
-		// IMPORTANT: Make sure the "Default project" dropdown in the Package Manager Console
-		//   is set to "Lumivate.DotJournal" (not the Tests project).
+		// IMPORTANT: make sure your terminal is in the Lumivate.DotJournal
+		//   project folder (the one containing Lumivate.DotJournal.csproj),
+		//   not the Tests project.
 		//
-		//   Add-Migration AddJournalEntries
-		//   Update-Database
-		//
-		// TODO-dotjournal step 7: After adding UserId to JournalEntry, create another migration:
-		// (Tools > NuGet Package Manager > Package Manager Console):
-		//   Add-Migration AddUserIdToJournalEntry
-		//   Update-Database
-
-		public DbSet<JournalEntry> JournalEntries { get; set; }
+		// TODO-dotjournal step 7: After adding UserId to JournalEntry, create
+		// another migration. From your IDE's terminal, run:
+		//   dotnet ef migrations add AddUserIdToJournalEntry
+		//   dotnet ef database update
 	}
 }
